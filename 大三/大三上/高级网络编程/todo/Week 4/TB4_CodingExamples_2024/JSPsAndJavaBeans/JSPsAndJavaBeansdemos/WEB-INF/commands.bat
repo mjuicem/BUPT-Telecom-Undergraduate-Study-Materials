@@ -1,0 +1,1 @@
+javac -classpath "C:\Users\paula\ApacheTomcat10.0.27\apache-tomcat-10.0.27\lib\*";classes;. -d classes "C:\Users\paula\ApacheTomcat10.0.27\apache-tomcat-10.0.27\webapps\JSPdemos\WEB-INF\src\todaybean\TodayBean.java"

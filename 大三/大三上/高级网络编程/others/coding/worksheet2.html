@@ -1,0 +1,19 @@
+<html>
+<head>
+        function variable() {
+            if (document.forms[0].elements[0].value == null)
+                window.alert("it's null: enter something");
+            else if (document.forms[0].elements[0].value == "")
+                window.alert("empty string try again");
+            else
+                window.alert("entered something");
+        }
+
+</head>
+<body>
+<form>
+    <input type="text" name="test"><br>
+    <input type="button" onclick="variable()" value="what is the default?">
+</form>
+</body>
+</html>
