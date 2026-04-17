@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>
+            JavaScript mini-calculator
+        </title>
+        <script>
+            function validate(){
+                if(document.forms[0].username.value==""){
+                    alert("please enter name");
+                    document.forms[0].username.focus();
+                    document.forms[0].username.value = "please enter name";
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <form action="">
+            Name &nbsp;<input type="text" name="username"><br>
+            Email &nbsp;<input type="text" name="email"><br>
+            <input type="button" value="send" onclick="validate()">
+        </form>
+        <textarea rows="5" cols="30">
+
+</textarea>
+    </body>
+</html>
